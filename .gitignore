@@ -1,0 +1,44 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local base model and intermediate training artifacts
+models/base_model/
+models/**/checkpoint-*/
+models/**/checkpoints/
+models/**/training_args.bin
+models/**/optimizer.pt
+models/**/scheduler.pt
+models/**/rng_state.pth
+models/**/trainer_state.json
+
+# Experiment tracking and generated runs
+wandb/
+mlruns/
+lightning_logs/
+runs/
+
+# Caches and test/type-check artifacts
+.cache/
+cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs and operating system files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+desktop.ini

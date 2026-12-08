@@ -1,0 +1,27 @@
+{
+  "experiment": "best_config_model",
+  "rank": 16,
+  "lora_alpha": 32,
+  "learning_rate": 0.0002,
+  "lora_dropout": 0.1,
+  "weight_decay": 0.01,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "max_length": 512,
+  "num_train_epochs": 3,
+  "evaluated_examples": 100,
+  "json_validity": 1.0,
+  "exact_match": 0.28,
+  "field_precision": 0.7864823348694316,
+  "field_recall": 0.7876923076923077,
+  "field_f1": 0.787086856264412,
+  "selection_score": 0.8149607993850884,
+  "model_path": "/kaggle/working/models/fine_tuned/best_config_model"
+}
